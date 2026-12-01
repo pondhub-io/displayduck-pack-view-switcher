@@ -6,8 +6,8 @@
   "devDependencies": {
     "@tauri-apps/api": "^2.11.1",
     "@tauri-apps/plugin-fs": "^2.5.1",
-    "@displayduck/base": "^0.2.1",
-    "@displayduck/compiler": "^0.2.3"
+    "@displayduck/base": "^0.2.2",
+    "@displayduck/compiler": "^0.2.4"
   },
   "main": "./dist/view-switcher.js"
 }
